@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils";
 
 const navLinks = [
   { name: "首頁", href: "/" },
+  { name: "客戶管理", href: "/customers" },
   { name: "土地管理", href: "/land" },
   { name: "田間訪視", href: "/field-visits" },
   { name: "預算管理", href: "/budget" },
