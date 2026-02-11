@@ -11,7 +11,7 @@
  */
 
 import React, { useState, useEffect } from 'react';
-import { supabase } from './supabaseClient';
+import { supabase } from '@/lib/supabase';
 
 interface PackagingMaterial {
   id: string;
