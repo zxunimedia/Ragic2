@@ -15,7 +15,6 @@ const navLinks = [
   { name: "預算管理", href: "/budget" },
   { name: "月報系統", href: "/monthly-report" },
   { name: "联絡人管理", href: "/contacts" },
-  { name: "包装记录", href: "/packaging" },
   { name: "關於李孟居", href: "/about" },
   { name: "顧問服務", href: "/services" },
   { name: "媒體報導", href: "/media" },
