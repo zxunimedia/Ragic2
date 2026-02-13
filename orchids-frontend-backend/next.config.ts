@@ -5,8 +5,8 @@ import path from "node:path";
 const loaderPath = require.resolve('orchids-visual-edits/loader.js');
 
 const nextConfig: NextConfig = {
-  output: 'export',
-  trailingSlash: true,
+  // output: 'export', // Disabled to support dynamic routes
+  // trailingSlash: true,
   images: {
     unoptimized: true,
     remotePatterns: [
